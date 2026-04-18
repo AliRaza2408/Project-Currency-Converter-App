@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currenecy Converter Web Appp</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- fontAwesome CDN For Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="currency-container">
+        <header>Currency Converter</header>
+
+        <form action="#">
+            <div class="amount">
+                <p>Enter Amount</p>
+                <!-- step="any" => Allows any decimal or integer value (e.g., 1, 1.5, 2.75). -->
+                <!-- min="1" => The minimum value allowed is 1. (browser may prevent or show error) -->
+                <input type="number" id="amount-input" min="1" step="any">
+            </div>
+
+            <div class="drop-list">
+                <div class="from">
+                    <p>From<p>
+                    <div class="select_box">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="Not Found"> 
+                        <select id="from-select">
+                            <!-- option add through js -->
+                        </select>
+                    </div>
+                </div>
+
+                <div class="swap_icon">
+                    <i class="fas fa-exchange-alt"></i>
+                </div>
+
+                <div class="to">
+                    <p>To<p>
+                    <div class="select_box">
+                        <img src="https://flagsapi.com/PK/flat/64.png" alt="Not Found"> 
+                        <select id="to-select">
+                            <!-- option add through js -->
+                        </select>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Result Container  -->
+             <div class="result-container">
+                ....
+             </div>
+
+             <div id="error-message" class="error-text">
+                Something Goes Wrong
+            </div>
+
+            <button type="submit">
+                Get Exchange Rate
+            </button>
+
+            <!-- Graph Section  -->
+             <div id="graph-section">
+                <h4>Last 7 Days Trend</h4>
+                <canvas id="rateChart" height="200"></canvas>
+             </div>
+
+             <!-- History Section  -->
+             <div class="history-container">
+                <p class="history-title">Recent Conversions</p>
+
+                <div class="history-list">
+                    <!-- Code will be dynamically Added through JS -->
+                </div>
+
+                <button onclick="clearHistory()" class="clearbtn">
+                    <i class="fas fa-trash"></i>
+                    Clear History
+                </button>
+             </div>
+
+             <br>
+             <div class="copyright">
+                Made with <span class="heart">&hearts;</span> by
+                <a href="https://github.com/AliRaza2408">S. Ali Raza</a>  
+             </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f3e7e9;
+    background: -webkit-linear-gradient(to right, #e3eeff, #f3e7e9);
+    background: linear-gradient(to right, #e3eeff, #f3e7e9);
+    /* padding: 20px; */
+}
+
+/* Currency Container  */
+.currency-container {
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid black;
+    padding: 20px 40px;
+    border-radius: 20px;
+    background: #fff;
+    box-shadow: 0px 10px 30px rgba(103, 110, 218, 0.2);
+    position: relative;
+    /* overflow: hidden; */
+}
+
+/* heading  */
+.currency-container header {
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+form {
+    margin: 20px 0px;
+}
+
+form :where(input, select, button) {
+    width: 100%;
+    outline: none;
+    /* border: none; */
+    border-radius: 10px;
+}
+
+form p {
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #666;
+    font-weight: 600;
+}
+
+/* Inputs  */
+form input {
+    height: 55px;
+    padding: 13px;
+    border: 1px solid #eee;
+    background: #f9f9f9;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border: 2px solid #676EDA;
+    background: #fff;
+}
+
+form .drop-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.from,
+.to {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    width: 40%;
+}
+
+
+
+.select_box {
+    display: flex;
+    width: 100%;
+    /* flex-direction: column; */
+    height: 50px;
+    align-items: center;
+    /* justify-content: space-between; */
+    padding: 0px 10px;
+    border: 1px solid #eee;
+    background: #f9f9f9;
+    cursor: pointer;
+}
+
+.select_box img {
+    max-width: 28px;
+    pointer-events: none;
+}
+
+select {
+    /* width: auto; */
+    font-size: 18px;
+    padding: 10px;
+    margin-left: 10px;
+    background: transparent;
+    border: none;
+    color: #333;
+    /* appearance: none; */
+    /*Browsers automatically style some elements (like buttons, inputs, dropdowns). 
+    👉 You’re telling the browser: “Don’t use your default design — I’ll style this myself.”*/
+}
+
+
+/* Swap Icon Section  */
+.swap_icon {
+    cursor: pointer;
+    font-size: 22px;
+    color: #676EDA;
+    background: #f5f0ff;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin-top: 30px;
+    transition: transform 0.4s ease;
+}
+
+.swap_icon:hover {
+    transform: rotate(180deg);
+    background: #676EDA;
+    color: white;
+}
+
+/* Result Container  */
+.result-container {
+    font-size: 20px;
+    margin: 25px 0px;
+    text-align: center;
+    font-weight: 800;
+    color: #676EDA;
+    min-height: 25px;
+}
+
+.error-text {
+    color: #676EDA;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+    display: none;
+}
+
+form button {
+    height: 60px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    background: #676EDA;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0px 5px 15px rgba(103, 110, 218, 0.3);
+    position: relative;
+
+}
+
+form button:hover {
+    background: #5558cc;
+    transform: translateY(-2px);
+}
+
+form button:active {
+    transform: translateY(0px);
+}
+
+
+/* Graph Section  */
+#graph-section {
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    display: none;
+}
+
+#graph-section h4 {
+    font-size: 15px;
+    color: #888;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* History Section  */
+.history-container {
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.history-title {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 0px;
+}
+
+.history-list {
+    list-style: none;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    padding: 8px 10px;
+    background: #fcfcfc;
+    border-radius: 6px;
+    margin-bottom: 5px;
+    border-left: 3px solid #676EDA
+}
+
+.history-item span {
+    font-weight: 500;
+}
+
+.clearbtn {
+    background: none;
+    border: 1px solid #e74c3c;
+    color: #e74c3c;
+    /* padding: 4px 10px; */
+    /* border-radius: 5px; */
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: 0.2s;
+    box-shadow: 0px 0px 6px rgba(231, 76, 60, 0.6);
+}
+
+.clearbtn:hover {
+    background: #e74c3c;
+    color: white;
+
+}
+
+.fa-trash {
+    margin-right: 5px;
+}
+
+.copyright {
+    font-weight: 400;
+    text-align: center;
+    padding: 10px 5px 5px;
+    color: #888;
+    font-size: 15px;
+}
+
+a {
+    color: #5558cc;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.heart {
+    color: red;
+    font-size: 20px;
+}
